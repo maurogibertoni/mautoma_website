@@ -12,7 +12,7 @@ Lingua del sito: inglese. Lingua con il proprietario: italiano.
   `text` (`html`, `align`, `color`, `size`), `image` (`src`, `href`), `button` (`text`, `href`),
   `gallery` (`srcs`), `video` (`src`), `stack` (`items`: elementi impilati in una colonna).
 - `content/media_map.json` — URL originali SuperSite → file locali in `docs/media/` (immagini e PDF scaricati).
-- `assets/themes/contrast.css` (+ `_base.css`) — grafica attuale, scelta dal proprietario (blu notte del logo, accento azzurro, Space Grotesk + Inter). `assets/style.css` è la vecchia grafica SuperSite, non più usata.
+- `assets/themes/contrast.css` (+ `_base.css`) — grafica attuale, scelta dal proprietario (tutto il sito in blu notte con intestazione bianca e linee chiare spesse tra le sezioni, accento azzurro, Space Grotesk + Inter). `assets/style.css` è la vecchia grafica SuperSite, non più usata.
 - `tools/build.py` — genera il sito in `docs/` (servito da GitHub Pages, branch `main`, cartella `/docs`).
 
 ## Flusso di lavoro

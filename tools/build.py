@@ -98,7 +98,7 @@ def layout(title, body, description="", active="", body_class=""):
 <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{css}">
 </head>
-<body class="{body_class}">
+<body class="{body_class}{" dark-page" if THEME == "contrast" and "dark-page" not in body_class else ""}">
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="logo" href="/"><img src="{media(SITE['logo'])}" alt="MAUTOMA" width="338" height="75"></a>

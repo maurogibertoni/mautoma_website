@@ -22,7 +22,7 @@
 .page-sections .section.hero { background: var(--bg-alt); border-bottom: 0; }
 .eyebrow { color: #6fd3f5; }
 
-/* pagine in blu notte (home e blog): classe dark-page */
+/* tutto il sito in blu notte (classe dark-page), intestazione bianca */
 .dark-page { background: #0a0d3d; }
 .page-home .home-hero { padding-bottom: 40px; }
 .dark-page .section, .dark-page .section.alt { background: #0a0d3d; color: #b9bfdc; }
@@ -43,3 +43,34 @@
 .dark-page .page-head { background: #0a0d3d; margin-bottom: 0; padding-bottom: 64px; }
 .dark-page .page-head .page-title { color: #fff; }
 .dark-page .page-head .lead { color: #b9bfdc; }
+
+/* testi, titoli e link su blu notte */
+.dark-page { color: #c9cee8; }
+.dark-page h1, .dark-page h2, .dark-page h3, .dark-page .page-title { color: #fff; }
+.dark-page .text strong { color: #fff; }
+.dark-page main a:not(.button):not(.card):not(.game-card):not(.more) { color: #6fd3f5; }
+.dark-page .lead { color: #b9bfdc; }
+
+/* pagine degli automi, Donate, Contacts */
+.dark-page.page-sections .section.hero { background: #0a0d3d; border-top: 0; }
+.dark-page.page-sections .section.hero .text { color: #b9bfdc; }
+.dark-page.page-sections .section.hero .image img { box-shadow: 0 24px 48px -20px rgba(0,0,0,.6); }
+.dark-page.page-sections .section:first-child { border-top: 0; }
+.dark-page .button { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+.dark-page .button:hover { background: #0aa3d8; border-color: #0aa3d8; color: #fff; }
+.dark-page .button.primary { background: #0aa3d8; border-color: #0aa3d8; }
+.dark-page .button.primary:hover { background: #0886b2; border-color: #0886b2; }
+.dark-page.page-support-mautoma .section.hero .button { background: #0aa3d8; border-color: #0aa3d8; }
+
+/* Mautomas: titoletti delle due griglie */
+.dark-page.page-mauto2 .section .cell-text .section-title, .dark-page.page-mauto2 .section .text { color: #fff; }
+.dark-page .page-head + .section { border-top: 8px solid rgba(255,255,255,.18); }
+
+/* singolo post */
+.dark-page .post .meta { color: #9aa1c7; }
+.dark-page .post .back a { color: #9aa1c7; }
+.dark-page .post .back a:hover { color: #6fd3f5; }
+.dark-page .post-body { color: #c9cee8; }
+.dark-page.page-post main { border-top: 0; }
+.dark-page.page-post .site-footer { margin-top: 96px; }
+.dark-page.page-mauto2 .section:not(:has(.section-title)) { border-top: 0; padding-top: 8px; }
