@@ -4,7 +4,7 @@ Sito statico di Mauro Gibertoni (automa/modalità solitario per giochi da tavolo
 Lingua del sito: inglese. Lingua con il proprietario: italiano.
 
 ## Struttura
-- `content/site.json` — dominio, logo, banner, menu.
+- `content/site.json` — dominio, logo, banner, menu, `theme` (tema grafico attivo: `contrast`), testi della home (`tagline`, `hero_title`, `hero_text`).
 - `content/posts.json` — post del blog: `id` (numero, univoco), `slug`, `title`, `date` (AAAA-MM-GG), `tags`, `cover` (URL immagine), `body` (HTML semplice: `<p>`, `<br>`, `<a>`, `<ul>`, `<strong>`).
 - `content/pages/<slug>.json` — una pagina per file, pubblicata su `/<slug>/`. Formato: `title` + `sections[]`;
   ogni sezione ha `bg` (colore), `bgimg` (immagine di sfondo, opzionale), `dark` (testo chiaro), `rows[]`;
@@ -12,7 +12,7 @@ Lingua del sito: inglese. Lingua con il proprietario: italiano.
   `text` (`html`, `align`, `color`, `size`), `image` (`src`, `href`), `button` (`text`, `href`),
   `gallery` (`srcs`), `video` (`src`), `stack` (`items`: elementi impilati in una colonna).
 - `content/media_map.json` — URL originali SuperSite → file locali in `docs/media/` (immagini e PDF scaricati).
-- `assets/style.css` — grafica.
+- `assets/themes/contrast.css` (+ `_base.css`) — grafica attuale, scelta dal proprietario (blu notte del logo, accento azzurro, Space Grotesk + Inter). `assets/style.css` è la vecchia grafica SuperSite, non più usata.
 - `tools/build.py` — genera il sito in `docs/` (servito da GitHub Pages, branch `main`, cartella `/docs`).
 
 ## Flusso di lavoro

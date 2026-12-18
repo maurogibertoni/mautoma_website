@@ -8,25 +8,6 @@
    "rows": [
     [
      {
-      "left": 738.0,
-      "width": 225.0,
-      "type": "text",
-      "html": "<p><a href=\"mailto:maurogibertoni@gmail.com\" style=\"color:#212121\">maurogibertoni@gmail.com</a></p>",
-      "align": "left",
-      "color": "#212121",
-      "size": 15,
-      "w": 0.242
-     }
-    ]
-   ]
-  },
-  {
-   "bg": "#FFFFFF",
-   "bgimg": null,
-   "dark": false,
-   "rows": [
-    [
-     {
       "type": "stack",
       "w": 0.48,
       "items": [
