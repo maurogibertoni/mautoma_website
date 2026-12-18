@@ -37,11 +37,11 @@
 .page-home .site-footer { margin-top: 0; border-top: 1px solid #23285e; }
 
 /* home: intestazione blu e linee chiare tra le sezioni */
-.page-home .site-header { background: #0a0d3d; border-bottom: 1px solid rgba(255,255,255,.18); }
+.page-home .site-header { background: #0a0d3d; border-bottom: 8px solid rgba(255,255,255,.18); }
 .page-home .logo img { border-radius: 999px; }
 .page-home .menu a { color: #b9bfdc; }
 .page-home .menu a:hover, .page-home .menu a.active { color: #fff; }
 .page-home .nav-burger span { background: #fff; }
 .page-home nav { background: #0a0d3d; }
-.page-home .section { border-top: 1px solid rgba(255,255,255,.18); }
-.page-home .site-footer { border-top: 1px solid rgba(255,255,255,.18); }
+.page-home .section { border-top: 8px solid rgba(255,255,255,.18); }
+.page-home .site-footer { border-top: 8px solid rgba(255,255,255,.18); }
