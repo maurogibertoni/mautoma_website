@@ -355,9 +355,9 @@ def main():
 
     posts = sorted(json.loads((CONTENT / "posts.json").read_text(encoding="utf-8")),
                    key=lambda p: p["date"], reverse=True)
-    write("/", layout("home", render_home(posts), active="/", body_class="page-home"))
+    write("/", layout("home", render_home(posts), active="/", body_class="page-home dark-page"))
     blog_head = '<section class="page-head"><div class="wrap"><h1 class="page-title">Blog</h1><p class="lead">News, new Mautomas and design notes.</p></div></section>' if CLEAN else ""
-    write("/blog/", layout("blog", blog_head + f'<section class="section"><div class="wrap">{post_cards(posts)}</div></section>', active="/blog", body_class="page-blog"))
+    write("/blog/", layout("blog", blog_head + f'<section class="section"><div class="wrap">{post_cards(posts)}</div></section>', active="/blog", body_class="page-blog dark-page"))
     for p in posts:
         write(post_url(p), render_post(p))
 
