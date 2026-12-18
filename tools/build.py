@@ -305,7 +305,6 @@ def render_home(posts):
     <p class="lead">{esc(SITE['hero_text'])}</p>
     <div class="hero-actions"><a class="button primary" href="/mauto2">Explore the Mautomas</a><a class="button ghost" href="/contacts">Work with us</a></div>
   </div>
-  <div class="hero-image" style="background-image:url('{media(SITE["banner"])}')"></div>
 </section>
 <section class="section">
   <div class="wrap">

@@ -21,3 +21,17 @@
 .page-head { background: var(--bg-alt); padding-bottom: 56px; margin-bottom: 24px; }
 .page-sections .section.hero { background: var(--bg-alt); border-bottom: 0; }
 .eyebrow { color: #6fd3f5; }
+
+/* home tutta in blu notte */
+.page-home { background: #0a0d3d; }
+.page-home .home-hero { padding-bottom: 40px; }
+.page-home .section, .page-home .section.alt { background: #0a0d3d; color: #b9bfdc; }
+.page-home .section.alt { background: #0e124a; }
+.page-home .section-title, .page-home .more, .page-home .game-name { color: #fff; }
+.page-home .more:hover { color: #6fd3f5; }
+.page-home .game-cover { background: #141a5c; }
+.page-home .card { background: #141a5c; border-color: #23285e; color: #b9bfdc; }
+.page-home .card h3 { color: #fff; }
+.page-home .card .meta, .page-home .card .excerpt { color: #9aa1c7; }
+.page-home .card:hover { box-shadow: 0 24px 48px -20px rgba(0,0,0,.6); }
+.page-home .site-footer { margin-top: 0; border-top: 1px solid #23285e; }
