@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <pattern id="g" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="2"/>
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="30%" r="60%">
+      <stop offset="0" stop-color="#0aa3d8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0aa3d8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0a0d3d"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <!-- scudo stilizzato -->
+  <g transform="translate(1150 230)" fill="none" stroke="#6fd3f5" stroke-width="10" stroke-linejoin="round">
+    <path d="M150 0 L290 50 V210 C290 330 210 420 150 460 C90 420 10 330 10 210 V50 Z"/>
+    <path d="M150 70 V390 M70 190 H230" stroke-width="8" stroke-opacity=".7"/>
+  </g>
+  <rect x="120" y="700" width="1360" height="8" fill="#ffffff" fill-opacity=".18"/>
+  <text x="120" y="300" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="8" fill="#6fd3f5">MONTHLY SOLO CHALLENGE</text>
+  <text x="120" y="440" font-family="Helvetica, Arial, sans-serif" font-size="112" font-weight="700" fill="#ffffff">Kingdom Come:</text>
+  <text x="120" y="570" font-family="Helvetica, Arial, sans-serif" font-size="112" font-weight="700" fill="#ffffff">Deliverance</text>
+  <text x="120" y="800" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#b9bfdc">A new challenge every month on BoardGameGeek · by Mautoma</text>
+</svg>

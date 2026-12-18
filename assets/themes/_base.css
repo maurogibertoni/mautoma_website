@@ -168,3 +168,9 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--title); font-weight: va
   .footer-inner { grid-template-columns: 1fr; }
   .site-footer { margin-top: 56px; }
 }
+
+/* contenuti extra nei post */
+.post-body h3 { font-size: 24px; margin: 1.6em 0 .6em; }
+.post-body ul { padding-left: 1.2em; margin: 0 0 1.1em; }
+.post-body li { margin-bottom: .3em; }
+.post-body .video { margin: 1.4em 0; border-radius: var(--radius-img); overflow: hidden; }
