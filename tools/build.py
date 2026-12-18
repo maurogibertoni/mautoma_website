@@ -303,7 +303,7 @@ def render_home(posts):
     <p class="eyebrow">Mautoma · Automa design studio</p>
     <h1>{esc(SITE['hero_title'])}</h1>
     <p class="lead">{esc(SITE['hero_text'])}</p>
-    <div class="hero-actions"><a class="button primary" href="/mauto2">Explore the Mautomas</a><a class="button ghost" href="/contacts">Work with us</a></div>
+    <div class="hero-actions"><a class="button primary" href="/mauto2">Explore the Mautomas</a></div>
   </div>
 </section>
 <section class="section">
