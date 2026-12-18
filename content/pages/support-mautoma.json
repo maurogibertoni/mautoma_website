@@ -1,0 +1,82 @@
+{
+ "title": "Donate",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 738.0,
+      "width": 225.0,
+      "type": "text",
+      "html": "<p><a href=\"mailto:maurogibertoni@gmail.com\" style=\"color:#212121\">maurogibertoni@gmail.com</a></p>",
+      "align": "left",
+      "color": "#212121",
+      "size": 15,
+      "w": 0.242
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": -16.0,
+        "width": 513.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_a035b2d9ca35d1c478a580934ce996a4bdb6c815.jpeg/v1/w_513,h_0/a035b2d9ca35d1c478a580934ce996a4bdb6c815.jpg",
+        "href": null,
+        "w": 0.553
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 470.0,
+        "type": "text",
+        "html": "<h1> If you like MAUTOMAs and want to support them</h1>",
+        "align": "center",
+        "color": "#212121",
+        "size": 45,
+        "w": 0.506
+       },
+       {
+        "left": 521.0,
+        "width": 470.0,
+        "type": "text",
+        "html": "<p>you can buy me a cappuccino</p>",
+        "align": "center",
+        "color": "#595959",
+        "size": 24,
+        "w": 0.506
+       },
+       {
+        "left": 674.0,
+        "width": 159.0,
+        "type": "button",
+        "text": "Free donation",
+        "href": "https://paypal.me/maurogibertoni",
+        "color": "#FFFFFF",
+        "w": 0.171
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

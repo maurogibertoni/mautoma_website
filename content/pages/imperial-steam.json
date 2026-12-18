@@ -1,0 +1,107 @@
+{
+ "title": "Imperial Steam",
+ "sections": [
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 442.0,
+      "type": "text",
+      "html": "<p><strong>IMPERIAL STEAM</strong><br>This is a solo mode that I developed with David Turczi and which should have become official.</p>",
+      "align": "left",
+      "color": "#595959",
+      "size": 18,
+      "w": 0.476
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_780d2baedf38a75db860aeccab7e535193aafef0.jpeg/v1/w_0,h_438/780d2baedf38a75db860aeccab7e535193aafef0.jpg",
+      "href": null,
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook and cards</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Rulebook [EN]",
+      "href": "https://files.supersite.aruba.it/media/20738_fd067fcb9b8a427e2c77a7a7a05f308f70356c6c.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Cards [EN]",
+      "href": "https://files.supersite.aruba.it/media/20738_852e03a06b1cab18ae8caafe9a76d1189d740886.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Regolamento [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_1bf15f8cb0e5150836ded48379627162631a8a19.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Regeln [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_4f951b18cec9866096226ffa9395b42b610a6f1a.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Karten [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_4a8d4478b5a50f3ce318ac21dafd172c490928db.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  }
+ ]
+}

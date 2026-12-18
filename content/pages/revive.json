@@ -1,0 +1,276 @@
+{
+ "title": "REVIVE",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> REVIVE</h2>",
+        "align": "left",
+        "color": "#212121",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>With this solo mode you will try to reach certain scoring thresholds like in the solo mode included in the base game. But, the rules of this mode make the solo experience more interactive adding a deck of 6 cards that simulate the presence of another player which competes with you in exploring the map, occupying terrains with buildings and populations and in collecting artifacts.</p>",
+        "align": "left",
+        "color": "#000000",
+        "size": 16,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_e235f11b58f07b9a6f34ae465882e46a53e8b8f8.jpeg/v1/w_437,h_0/e235f11b58f07b9a6f34ae465882e46a53e8b8f8.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>MAUTOMA RULES FOR THE BASE GAME</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 24,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Regolamento - gioco base [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_f3aee8ed139507af11f231c86a0722c85875db25.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Rulebook - base game [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_9558c7abbc95ac3ffce54a49c85bf1b5ece66b8c.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Regeln [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_4b1313647630f22e5ce24d4a044109f34d680e41.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>MAUTOMA RULES FOR EXPANSION</p>",
+      "align": "center",
+      "color": "#e3e3e3",
+      "size": 24,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Rules - core + exp. [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_465dbb4d5e97819fdfb2b855537951888bef566d.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Regole - base + esp. [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_904d96369bc54c68365661bb72a215b3e36322e8.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>CARDS and PLAYMAT</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 24,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Cards & Playmat",
+      "href": "https://files.supersite.aruba.it/media/20738_283b12fd0bb183f74a7f6b623e6aec04e05c92f0.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "New playmat",
+      "href": "https://files.supersite.aruba.it/media/20738_456adc1a34c2421507352050cbad0e632eb5b71e.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Solo campaignn for the base game</strong></p>",
+      "align": "center",
+      "color": "#e3e3e3",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Solo Challenge #1",
+      "href": "https://files.supersite.aruba.it/media/20738_4a746d20f099c47049d2699ea55a6af9c743d321.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Solo Challenge #2",
+      "href": "https://files.supersite.aruba.it/media/20738_90f784fd5d696f546646859d7f1420af8a87d99d.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Solo Challenge #3",
+      "href": "https://files.supersite.aruba.it/media/20738_f482b766d0db9884da7b1d81a65584c3ff6f0d0e.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Solo Challenge #4",
+      "href": "https://files.supersite.aruba.it/media/20738_dcd9bca1c5d4b8a3957b11cf7e4ba3025ad714a8.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Solo Challenge #5",
+      "href": "https://files.supersite.aruba.it/media/20738_fbf0d8511cbb82ec3ec730cfd95cb7ead14331e0.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_3e8cc693d4de18deaa0d21c2966be0b18b8da344.jpeg/v1/w_300,h_211/3e8cc693d4de18deaa0d21c2966be0b18b8da344.jpg",
+       "https://files.supersite.aruba.it/media/20738_9d1dc39c0a4fdf850cf4dd7dc44adaec9a43d2b0.jpeg/v1/w_300,h_211/9d1dc39c0a4fdf850cf4dd7dc44adaec9a43d2b0.jpg",
+       "https://files.supersite.aruba.it/media/20738_4cb215c274b0dd193bdd3bec99c3b5381a46c515.jpeg/v1/w_300,h_211/4cb215c274b0dd193bdd3bec99c3b5381a46c515.jpg",
+       "https://files.supersite.aruba.it/media/20738_0768610f15881146ea19d48948dab04ac3e3170e.jpeg/v1/w_300,h_211/0768610f15881146ea19d48948dab04ac3e3170e.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

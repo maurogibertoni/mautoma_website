@@ -1,0 +1,120 @@
+{
+ "title": "TGZ's Mautoma",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_199b587dff57aacb16b0b077acab6047a33b4571.jpeg/v1/w_0,h_488/199b587dff57aacb16b0b077acab6047a33b4571.jpeg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> TGZ's Mautoma</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>Together with Mautoma you will enter into the deep Africa. Mautoma worships a particular god who gives him very special powers. You will have to offer many gifts to your god to help you win the new challenge.</p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_aa6951db28eb11f9475f4d04615bb4bab6ad9feb.jpeg/v1/w_437,h_0/aa6951db28eb11f9475f4d04615bb4bab6ad9feb.jpeg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook and cards</strong></p>",
+      "align": "center",
+      "color": "#e3e3e3",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_199b587dff57aacb16b0b077acab6047a33b4571.jpeg/v1/w_0,h_214/199b587dff57aacb16b0b077acab6047a33b4571.jpeg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Rulebook",
+      "href": "https://files.supersite.aruba.it/media/20738_8d4beb5dc76a05e53d4e46564e275e0a4ee616df.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Cards",
+      "href": "https://files.supersite.aruba.it/media/20738_b6aa05375ebbaf2c8c7ab97349d2ed60d3a6dbce.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_8978f210f46796684d639e6358e2bd4e7dfd7cf7.jpeg/v1/w_300,h_217/8978f210f46796684d639e6358e2bd4e7dfd7cf7.jpg",
+       "https://files.supersite.aruba.it/media/20738_a08800d6867b23d6ac033191ee12eb79c63b56fb.jpeg/v1/w_300,h_217/a08800d6867b23d6ac033191ee12eb79c63b56fb.jpg",
+       "https://files.supersite.aruba.it/media/20738_a4cb2abb3c16da57b602dec8b04c7871bd935953.jpeg/v1/w_300,h_217/a4cb2abb3c16da57b602dec8b04c7871bd935953.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

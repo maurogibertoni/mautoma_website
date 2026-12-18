@@ -1,0 +1,327 @@
+{
+ "title": "Marco Polo II",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpeg/v1/w_0,h_999/a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 67.0,
+      "width": 860.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_5a9c98f8a47d4ebdd5000eb6fd6655c873b83581.jpeg/v1/w_860,h_0/5a9c98f8a47d4ebdd5000eb6fd6655c873b83581.jpg",
+      "href": null,
+      "w": 0.927
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<h2> Marco Polo II</h2>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 39,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>The journey in the east continues with Marco Polo II In the service of the Kahn. This new generation of Mautoma introduces the Smart Mat, a playmat that implements various mechanisms integrating with the solo deck.</p><p><p>Intelligence is not artificial, it is analog!</p></p>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 18,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpeg/v1/w_0,h_214/a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_fe0c33e191882356f3712e1afa94817d726cc401.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_525630769ff9ede24d858b8a944beebbfb827cfc.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Deutsch",
+      "href": "https://files.supersite.aruba.it/media/20738_534f1198e11291d80098cb7ea511dd97c45f4849.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards & Playmat</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpeg/v1/w_0,h_288/a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Automa deck",
+      "href": "https://files.supersite.aruba.it/media/20738_d41ae0a40194fe703e4899268d754630b15e402f.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Smart Mat [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_1e140471c0ccaf5aecc4717cc3ccdc3092ff7cd3.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Trip slides",
+      "href": "https://files.supersite.aruba.it/media/20738_fd36f91debf540f3151443fe6e646842a8635b29.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Smart Mat [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_0bfb6cb0b610699efdfe70ac30f908b4c2589695.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Characters</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpeg/v1/w_0,h_288/a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Pack#1 [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_0b86836433b308d5d2a42b9f56e4b1f53253f6ff.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Pack#1 [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_0697232ef64cd4fc39df6056a788ed6c12de9149.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Pack#1 [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_6825d348bbe8e2428f56edb33549bc1bac317268.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "P 1-2-3",
+      "href": "https://files.supersite.aruba.it/media/20738_8fa0eebde94bc6569e688c5a98873805b09fe845.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Pack#2 [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_b6c632c7ed5bb103118488b38c3d06af6b694eac.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Pack#2 [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_e1fe11f4af9188ca0ca4e42a123c452313b38267.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Pack#2 [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_9acda5802dfae4b26320a3be39ddff49dd81f36b.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong> Support documentation <br></strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpeg/v1/w_0,h_214/a854803d6d1bc4cc35be31441fbaf4cc29d6d204.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "FAQ [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_865b00ec50f02989acb4b65770676af1b349c715.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "FAQ [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_236ca0d909474afe41579fe08c2740e66d45ddef.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_d71d1093e92501fad6ef6f2019005a43fa180970.jpeg/v1/w_300,h_211/d71d1093e92501fad6ef6f2019005a43fa180970.jpg",
+       "https://files.supersite.aruba.it/media/20738_5a79099eb2b358c8b9f49a4cfda848374ece62bd.jpeg/v1/w_300,h_211/5a79099eb2b358c8b9f49a4cfda848374ece62bd.jpg",
+       "https://files.supersite.aruba.it/media/20738_bc041ca19d0ff318d9e9b9ada198b5584acb2de5.jpeg/v1/w_300,h_211/bc041ca19d0ff318d9e9b9ada198b5584acb2de5.jpg",
+       "https://files.supersite.aruba.it/media/20738_fbe302b636e1af936fdc09df2e73f91d38d71ce9.jpeg/v1/w_300,h_211/fbe302b636e1af936fdc09df2e73f91d38d71ce9.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

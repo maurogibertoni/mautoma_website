@@ -1,0 +1,55 @@
+{
+ "title": "Contacts",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<h2> Write me</h2>",
+      "align": "left",
+      "color": "#212121",
+      "size": 39,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>If you want to contribute to Mautoma world by translating a ruleboook in your language, or partecipating the playtest or if you need any kind of information, please contact me at <a href=\"mailto:maurogibertoni@gmail.com\" style=\"color:#212121\">maurogibertoni@gmail.com</a></p>",
+      "align": "left",
+      "color": "#595959",
+      "size": 18,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>MAUTOMA is a brand MADE IN ITALY</p>",
+      "align": "center",
+      "color": "#e3e3e3",
+      "size": 18,
+      "w": 1.0
+     }
+    ]
+   ]
+  }
+ ]
+}

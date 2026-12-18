@@ -1,0 +1,289 @@
+{
+ "title": "Brass Birmingham Mautoma",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_eb952a8b61da5fd5b7d6c805123a411d82b0e018.jpeg/v1/w_0,h_490/eb952a8b61da5fd5b7d6c805123a411d82b0e018.jpg",
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Brass Birmingham Mautoma</h2>",
+        "align": "left",
+        "color": "#000000",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>This Mautoma was released in 2019. It allows you to play the Martin Wallace's master piece in solo against an automatic opponent driven by a deck of 22 cards. Tallon Simmons has created a usefull companion web app, that allows you to play this variant without printing the deck. Follow this link: <a href=\"https://fullstackcardboard.com/cards/birmingham/\" style=\"color:#ffffff\" target=\"_blank\" rel=\"noopener\">https://fullstackcardboard.com/cards/birmingham/</a></p>",
+        "align": "left",
+        "color": "#000000",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_694142d959ed6a1d3f4566001e7729fd3a28515e.jpeg/v1/w_437,h_0/694142d959ed6a1d3f4566001e7729fd3a28515e.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_957cf649c596d5279e34faba198e47fc6e49d544.jpeg/v1/w_0,h_382/957cf649c596d5279e34faba198e47fc6e49d544.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_0312a0c421b24f45e295d14c12ffa0bd8484c677.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_3ea2d688004e3a4ab127ef48d3609178b169dfbd.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Deutsch",
+      "href": "https://files.supersite.aruba.it/media/20738_475980a1aa575a9bfaaa4dca552a1cbc0e1a3dd7.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Português",
+      "href": "https://files.supersite.aruba.it/media/20738_7ecf195fcdcd77337072a8ef07feb9659c615fef.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Français",
+      "href": "https://files.supersite.aruba.it/media/20738_aa19487e5e4cd0cb1b45d2048bf6c9b982b91af9.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Magyar",
+      "href": "https://files.supersite.aruba.it/media/20738_43b13d51477f7893555628957aacb7fd823cf70f.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Español",
+      "href": "https://files.supersite.aruba.it/media/20738_e3aa65decebc8f53d6a34fb9e4f6a956c896b342.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Japan",
+      "href": "https://files.supersite.aruba.it/media/20738_4d1f12ac7bc9f8d67e86c1b3c24e8446f21e09d8.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_740ec0e8a2069f9f8b914f1fd639203b0bf83a4b.jpeg/v1/w_0,h_214/740ec0e8a2069f9f8b914f1fd639203b0bf83a4b.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_84d7cb83139be2d95c13091f672ca28e3a1cb636.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Deutsch",
+      "href": "https://files.supersite.aruba.it/media/20738_ccaa2dae43b6c952b0982ea32abdc06906756c7e.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Japan",
+      "href": "https://files.supersite.aruba.it/media/20738_739b50be363352d89768ffa388c323cfa71be34e.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Others</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_c15c66213ecb1f6fdba0012e49397cd32edbe0b7.jpeg/v1/w_0,h_214/c15c66213ecb1f6fdba0012e49397cd32edbe0b7.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "FAQ [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_0683f9de16755372c7cbd0131143c333efb597bd.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "FAQ [DEU]",
+      "href": "https://files.supersite.aruba.it/media/20738_04c5320bb15cf86ace9a2b1333d400571daaf1c4.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Player Aid [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_5f7f509a5832d2539da5ba313565aac7dfc0284e.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_0de6d3cf1b5673038333936fdfda2c87b464bd56.jpeg/v1/w_300,h_211/0de6d3cf1b5673038333936fdfda2c87b464bd56.jpg",
+       "https://files.supersite.aruba.it/media/20738_c15c66213ecb1f6fdba0012e49397cd32edbe0b7.jpeg/v1/w_300,h_211/c15c66213ecb1f6fdba0012e49397cd32edbe0b7.jpg",
+       "https://files.supersite.aruba.it/media/20738_d0cb7c568b86925388b63a83793747fa1f711224.jpeg/v1/w_300,h_211/d0cb7c568b86925388b63a83793747fa1f711224.jpg",
+       "https://files.supersite.aruba.it/media/20738_6ea51d59e60c8b2e75d17dbf9b5c6fcd0a2714b8.jpeg/v1/w_300,h_211/6ea51d59e60c8b2e75d17dbf9b5c6fcd0a2714b8.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "title": "Heaven & Ale",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Heaven & Ale</h2>",
+        "align": "left",
+        "color": "#212121",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>Heaven & Ale, beautiful abstract game released in 2017. Few and simple mechanics, that have captured me since the first game. The importance of each move is a boulder, which will heavily mark the final score. In this mode I tried to recreate the tension typical of this game, in which everyone constantly fears that the opponent may take away the tile that we absolutely need.</p><p><strong>THE NEW REVISION 2.0</strong></p><p>With the new rulebook version, the Automa is able to collect barrels and the solo variant provides several difficulty levels.</p><p>The version 2.0 uses the same automa deck of the previous version, so you have not to reprint them, but there is a new card, the disc card, where the Automa stores its scoring discs.</p>",
+        "align": "left",
+        "color": "#595959",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_2ed3e2878a8bdf7aad4babcabb56d0f839900622.jpeg/v1/w_437,h_0/2ed3e2878a8bdf7aad4babcabb56d0f839900622.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#e3e3e3",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_0eaf8bc588d23a216f1b36f17b12f66bad8f0146.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_eacc93bf9a8d84334018b2f6d5f07cb014d712c1.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Français",
+      "href": "https://files.supersite.aruba.it/media/20738_6b95376cdc25dfa18e9b93e2f4053159ac2275e1.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Español",
+      "href": "https://files.supersite.aruba.it/media/20738_a15acc792816ff8f5c24e67a7a10a45f8f0543e7.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards</strong></p>",
+      "align": "center",
+      "color": "#e3e3e3",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Automa deck",
+      "href": "https://files.supersite.aruba.it/media/20738_f4b4ed3241c8a6f0f33705aa644bfff3fba3915c.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Disc card",
+      "href": "https://files.supersite.aruba.it/media/20738_e9b6cceb0e1eb5dfee84b0355426e47a5e97b9c0.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_3c5705a2c284c0692a64159f6827b9569ab97409.jpeg/v1/w_300,h_211/3c5705a2c284c0692a64159f6827b9569ab97409.jpg",
+       "https://files.supersite.aruba.it/media/20738_a05e4377e92bddd0cc93fcb79ddbe822008e5ff4.jpeg/v1/w_300,h_211/a05e4377e92bddd0cc93fcb79ddbe822008e5ff4.jpg",
+       "https://files.supersite.aruba.it/media/20738_33cb027942311dbe0bd49bcd530bad8974be0707.jpeg/v1/w_300,h_211/33cb027942311dbe0bd49bcd530bad8974be0707.jpg",
+       "https://files.supersite.aruba.it/media/20738_c1141215d45a7ffb0862f9a89f4624f062a3c522.jpeg/v1/w_300,h_211/c1141215d45a7ffb0862f9a89f4624f062a3c522.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "title": "Through the Ages",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_ccba25c7f65b24f9c6b9503f727914e47a55a6be.jpeg/v1/w_0,h_466/pic2663291.jpeg",
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_ef7eb1cc829880ae781d46aad146cccadcaba57d.jpeg/v1/w_437,h_0/pic7001565.jpeg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2>Through the Ages</h2>",
+        "align": "left",
+        "color": "#000000",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p><em>Through the Ages</em> was one of the first games I bought when I started my board gaming hobby, and it was my first experience as solo designer.</p><p>Years later, I decided to revisit that project, renew it, and improve it. This is therefore a new version of the first automa. It can be played both with and without the <em>New Leaders and Wonders</em> expansion.</p>",
+        "align": "left",
+        "w": 0.476
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Files</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 18,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 58.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Regolamento (ITA)",
+      "href": "https://files.supersite.aruba.it/media/20738_8161fcb5a10b3712d7f8ee68312fd32e52f26416.pdf/o/regolamento mautoma tta.pdf",
+      "color": "#FFFFFF",
+      "w": 0.291
+     },
+     {
+      "left": 365.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Appendice (ITA)",
+      "href": "https://files.supersite.aruba.it/media/20738_f8346542938cd711bc63d7ebda4136df0a96e4a8.pdf/o/appendice ita.pdf",
+      "color": "#FFFFFF",
+      "w": 0.291
+     },
+     {
+      "left": 672.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Playmat (ITA)",
+      "href": "https://files.supersite.aruba.it/media/20738_a745244779997683a255766c1947464ae5f9a771.pdf/o/playmat.pdf",
+      "color": "#ffffff",
+      "w": 0.291
+     }
+    ],
+    [
+     {
+      "left": 58.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Rulebook (ENG)",
+      "href": "https://files.supersite.aruba.it/media/20738_a78689c5eda4b3301bc2fb88bf3431a50d3fdb92.pdf/o/mautoma rules tta.pdf",
+      "color": "#FFFFFF",
+      "w": 0.291
+     },
+     {
+      "left": 365.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Annex (ENG)",
+      "href": "https://files.supersite.aruba.it/media/20738_9b3976805f08d9fbf991470d36c743ce2a03c564.pdf/o/annex eng.pdf",
+      "color": "#FFFFFF",
+      "w": 0.291
+     },
+     {
+      "left": 672.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Playmat (ENG)",
+      "href": "https://files.supersite.aruba.it/media/20738_f1334aa70c8db3cfd7b9455f2f4ce25acf6f8a5a.pdf/o/playmat eng.pdf",
+      "color": "#ffffff",
+      "w": 0.291
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 672.0,
+      "width": 270.0,
+      "type": "button",
+      "text": "Cards",
+      "href": "https://files.supersite.aruba.it/media/20738_24ff0e7be0d3cdfb5f60e773f32c27c8c0e50d0d.pdf/o/cards_tta.pdf",
+      "color": "#ffffff",
+      "w": 0.291
+     }
+    ]
+   ]
+  }
+ ]
+}

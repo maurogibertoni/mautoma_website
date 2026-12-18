@@ -1,0 +1,153 @@
+{
+ "title": "Grand Austria Hotel",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Grand Austria Hotel</h2>",
+        "align": "left",
+        "color": "#212121",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>The dice management is one of my favorite mechanism, so it was mandatory for me to design an Automa for this game. I also appreciate the presence of malus that can strike when certain goals are not achieved. This is represented by the arrival of the emperor to control our zeal in managing the hotel. Let's add the constant shortage of money and the dish is served. A puzzle game that gives a lot of satisfaction when you can spin all the gears.</p>",
+        "align": "left",
+        "color": "#595959",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_11b4fd52b13f7faf5a2f9f4a94bc553abb0ab9e3.jpeg/v1/w_437,h_0/11b4fd52b13f7faf5a2f9f4a94bc553abb0ab9e3.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#7f7f7f",
+      "size": 45,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_a04f729933b139f7f0d28f9728bd8eca93db0668.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_4f2eefdc9997ce75a4afa1687d2e5f2376a98b44.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Pусский",
+      "href": "https://files.supersite.aruba.it/media/20738_0377b7de01a05046b4994da02a4a59a912ce89cd.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_def4657111ed4aeb0f0cae4be00152d91f01ad9c.jpeg/v1/w_0,h_281/def4657111ed4aeb0f0cae4be00152d91f01ad9c.jpg",
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards</strong></p>",
+      "align": "center",
+      "color": "#7f7f7f",
+      "size": 45,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "button",
+      "text": "Download",
+      "href": "https://files.supersite.aruba.it/media/20738_efe6501e850e39e1e431049e453c4e01814e7a48.pdf",
+      "color": "#FFFFFF",
+      "w": 0.995
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_a93326e1493cb9d2ab37b501791c479849d8fce6.jpeg/v1/w_300,h_211/a93326e1493cb9d2ab37b501791c479849d8fce6.jpg",
+       "https://files.supersite.aruba.it/media/20738_9b007d211d2801b54d44ded4b1b7cd148d3b0e9f.jpeg/v1/w_300,h_211/9b007d211d2801b54d44ded4b1b7cd148d3b0e9f.jpg",
+       "https://files.supersite.aruba.it/media/20738_525bf1cb6586f4908f82c498b8685d3cb84880c4.jpeg/v1/w_300,h_211/525bf1cb6586f4908f82c498b8685d3cb84880c4.jpg",
+       "https://files.supersite.aruba.it/media/20738_e059e7755717c0fc3e791f72641dea296f9114ac.jpeg/v1/w_300,h_211/e059e7755717c0fc3e791f72641dea296f9114ac.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "title": "Mautomas",
+ "sections": [
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>OFFICIAL SOLO MODES</strong></p>",
+      "align": "center",
+      "color": "#3f3f3f",
+      "size": 53,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_bbd99ac402a65c588577488bd2e82c5dfe00e693.jpeg/v1/w_275,h_0/bbd99ac402a65c588577488bd2e82c5dfe00e693.jpg",
+      "href": "/trismegistus2",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_32ef6726195bbae0d20035eb488cb9ab9ff556d7.jpeg/v1/w_275,h_0/32ef6726195bbae0d20035eb488cb9ab9ff556d7.jpg",
+      "href": "/steam-power",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_4f93c084e9e52d18d16132629f5ee275a05fde30.jpeg/v1/w_0,h_283/4f93c084e9e52d18d16132629f5ee275a05fde30.jpg",
+      "href": "/ice",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_98394c7a1450b56a20a2a7f381e95a57b5111b86.jpeg/v1/w_275,h_0/98394c7a1450b56a20a2a7f381e95a57b5111b86.jpg",
+      "href": "/rats-of-wistar",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_deea809416f2a5ecd6af3b86e4b26c51e5ac058e.jpeg/v1/w_275,h_0/deea809416f2a5ecd6af3b86e4b26c51e5ac058e.jpg",
+      "href": "/lets-waltz",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_b1dd24f1bbe2c4ae5aa458719730ea13401961a5.jpeg/v1/w_275,h_0/b1dd24f1bbe2c4ae5aa458719730ea13401961a5.jpg",
+      "href": null,
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>UNOFFICIAL SOLO MODES</p>",
+      "align": "center",
+      "color": "#ffffff",
+      "size": 39,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_9ebdfff008de12133c13560dc03a5b893fb831c6.jpeg/v1/w_275,h_0/9ebdfff008de12133c13560dc03a5b893fb831c6.jpg",
+      "href": "/brass-birmingham",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_fd6bec827d67c0ba0dce3c7ee511b0e13b6ac345.jpeg/v1/w_275,h_0/fd6bec827d67c0ba0dce3c7ee511b0e13b6ac345.jpg",
+      "href": "/brass-lancashire",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_8df4058e16f75ca98d2303e5d4afdc0def34f2bd.jpeg/v1/w_275,h_0/8df4058e16f75ca98d2303e5d4afdc0def34f2bd.jpg",
+      "href": "/food-chain-magnate",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_2ba64932a39825651f65658da7fddce1654827c5.jpeg/v1/w_275,h_0/2ba64932a39825651f65658da7fddce1654827c5.jpg",
+      "href": "/grand-austria-hotel",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_8c2fb4cf43ae82c084b8858277bfd05d5f8e2dc0.jpeg/v1/w_275,h_0/8c2fb4cf43ae82c084b8858277bfd05d5f8e2dc0.jpg",
+      "href": "/trismegistus",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_d13ce4a14e7315306fb59f6173d1af87e10bb86c.jpeg/v1/w_275,h_0/d13ce4a14e7315306fb59f6173d1af87e10bb86c.jpg",
+      "href": "/the-great-zimbabwe",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_80be5f6ef13430da7bce44ccde81d44abc44b81e.jpeg/v1/w_275,h_0/80be5f6ef13430da7bce44ccde81d44abc44b81e.jpg",
+      "href": "/the-voyages-of-marco-polo",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_58f3b5735b85e74cdecf97893d876f1cff8df808.jpeg/v1/w_275,h_0/58f3b5735b85e74cdecf97893d876f1cff8df808.jpg",
+      "href": "/marco-polo-ii",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_4f39cc320c78183e8fe7f11d9e1e4fe27fa1368f.jpeg/v1/w_275,h_0/4f39cc320c78183e8fe7f11d9e1e4fe27fa1368f.jpg",
+      "href": "/mombasa",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_64661048118a9d63fcb6828220d425976864c87c.jpeg/v1/w_275,h_0/64661048118a9d63fcb6828220d425976864c87c.jpg",
+      "href": "/rajas-of-the-ganges",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_003bf9ccca7ea66e5d9719225d4cb02d7611d8a6.jpeg/v1/w_275,h_0/003bf9ccca7ea66e5d9719225d4cb02d7611d8a6.jpg",
+      "href": "/railroad-revolution",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_63178230303f47af862844a7b8ce05eced1e5837.jpeg/v1/w_275,h_0/63178230303f47af862844a7b8ce05eced1e5837.jpg",
+      "href": "/great-western-trail",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_f3b31ada9a6fa2a456f1190f48aa3563383dad95.jpeg/v1/w_275,h_0/f3b31ada9a6fa2a456f1190f48aa3563383dad95.jpg",
+      "href": "/tiletum",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_f159b4c41551da3ade1a3ebdcec3f8ee6ff68941.jpeg/v1/w_275,h_0/f159b4c41551da3ade1a3ebdcec3f8ee6ff68941.jpg",
+      "href": "/viticulture-scenarios",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_780d2baedf38a75db860aeccab7e535193aafef0.jpeg/v1/w_0,h_276/780d2baedf38a75db860aeccab7e535193aafef0.jpg",
+      "href": "/imperial-steam",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_d6bda9205b214bed6ac791a611a050e5934072dc.jpeg/v1/w_275,h_0/d6bda9205b214bed6ac791a611a050e5934072dc.jpg",
+      "href": "/revive",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_300eb16e088140a06d9945495af510543af0d149.jpeg/v1/w_275,h_0/300eb16e088140a06d9945495af510543af0d149.jpg",
+      "href": "/teotihuacan",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_adad5bc6abd93a8d233bc8206df4105c28975e48.jpeg/v1/w_275,h_0/adad5bc6abd93a8d233bc8206df4105c28975e48.jpg",
+      "href": "/heaven-ale",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_5cf5671869068ef6ebc7ff51adcaa684820b6547.jpeg/v1/w_275,h_0/5cf5671869068ef6ebc7ff51adcaa684820b6547.jpg",
+      "href": "/tekhenu",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_7e1c0079092ff42816352510f170cfeff3c02931.jpeg/v1/w_275,h_0/7e1c0079092ff42816352510f170cfeff3c02931.jpg",
+      "href": "/ultimate-railroads",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_67a77b27194c4fd9f096f2ec962fafc9b9f1add7.jpeg/v1/w_275,h_0/67a77b27194c4fd9f096f2ec962fafc9b9f1add7.jpg",
+      "href": "/terminus",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 35.0,
+      "width": 275.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_5b6f1450f6de4c2965eeb251556ec11d9ba2114f.jpeg/v1/w_275,h_0/tta.jpeg",
+      "href": "/through-the-ages",
+      "w": 0.296
+     }
+    ]
+   ]
+  }
+ ]
+}

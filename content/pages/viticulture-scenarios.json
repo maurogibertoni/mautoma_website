@@ -1,0 +1,72 @@
+{
+ "title": "A DEAL WITH THE DEVIL",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> A DEAL WITH THE DEVIL</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p><p>This is the first in a series of Viticulture World fan-made scenarios. While the official Viticulture World scenarios are focused on the five continents, these scenarios are focused on certain themes.</p></p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 437.0,
+        "type": "button",
+        "text": "Cards and rules [ENG]",
+        "href": "https://files.supersite.aruba.it/media/20738_cabe24a324acd8e89387a1e45070dadecfe66589.pdf",
+        "color": "#FFFFFF",
+        "w": 0.471
+       },
+       {
+        "left": 36.0,
+        "width": 437.0,
+        "type": "button",
+        "text": "Karten und Regeln [DEU]",
+        "href": "https://files.supersite.aruba.it/media/20738_a2a847bec61274dc5a0185040524c352f7282977.pdf",
+        "color": "#FFFFFF",
+        "w": 0.471
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_3b710192f7c09b11a3db3dd5113be1c6b8f2e249.png/v1/w_437,h_0/3b710192f7c09b11a3db3dd5113be1c6b8f2e249.png",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

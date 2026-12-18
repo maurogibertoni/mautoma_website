@@ -1,0 +1,130 @@
+{
+ "title": "Trismegistus",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpeg/v1/w_0,h_481/f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_26eca74e1507e22d16219a1463e98bcbcf13040b.jpeg/v1/w_437,h_0/26eca74e1507e22d16219a1463e98bcbcf13040b.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Trismegistus</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p><p>This is an alternative rule set for solo playing against Trismaugistus. In order to play in this mode, you only need the solo content from the base box.</p></p><p><p>This mode was created with the aim of making the solo variant of the base game more competitive and more easy to manage by minimizing the check of the tiebreakers.</p></p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_886696b145ded7ae06785a09cba97255e68652ef.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_6cf6601b471d7a64766726ce10308b42dd8e5734.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Deutsch",
+      "href": "https://files.supersite.aruba.it/media/20738_252820ec640f0e93d635db10fb45be834b93dc68.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpeg/v1/w_0,h_371/f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_99288f127b858e328060c7c5e5ce88648980e927.jpeg/v1/w_300,h_211/99288f127b858e328060c7c5e5ce88648980e927.jpg",
+       "https://files.supersite.aruba.it/media/20738_a9319449d9f69bf622e21ed353629d0111470e94.jpeg/v1/w_300,h_211/a9319449d9f69bf622e21ed353629d0111470e94.jpg",
+       "https://files.supersite.aruba.it/media/20738_879ef66983b2bf819e488fb9355702a8677eec5c.jpeg/v1/w_300,h_211/879ef66983b2bf819e488fb9355702a8677eec5c.jpg",
+       "https://files.supersite.aruba.it/media/20738_41ffa6fb21e23f14c6399c62c1b597e6169ba417.jpeg/v1/w_300,h_211/41ffa6fb21e23f14c6399c62c1b597e6169ba417.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

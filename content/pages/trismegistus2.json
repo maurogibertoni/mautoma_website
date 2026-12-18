@@ -1,0 +1,121 @@
+{
+ "title": "Trismegistus (2026 edition)",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpeg/v1/w_0,h_481/f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 22.0,
+        "width": 465.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_46fc6efe76a49eb3dee65766ff782cfc20997047.jpeg/v1/w_465,h_0/q3.jpeg",
+        "href": null,
+        "w": 0.501
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2>Trismegistus (2026 edition)</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 28,
+        "w": 0.476
+       },
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>The new edition of Trismegistus includes an official Mautoma: Homunculus. It implements a simple and smart mechanism to take track of the Automa's objectives, that it must meet to complete its experiments. I love the work made by Tascini, Pierlorenzi and B&D, that makes this game more elegant and streamlined.</p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 222.0,
+      "width": 275.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 0.296
+     },
+     {
+      "left": 521.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_0560f72cb42ac255d1a61cdf2024ee55cc25e6e1.pdf/o/tris_rulebook_solo_web.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": null,
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "text",
+      "html": "<p><strong>Video tutorial</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 18,
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpeg/v1/w_0,h_371/f59c0ee1d83f9e38d7983c0eeb897c2688b5ed0a.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 11.0,
+      "width": 969.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_432994bd079287fc9d2c4b69603ec8526eb185c8.jpeg/v1/w_300,h_220/q1.jpeg",
+       "https://files.supersite.aruba.it/media/20738_043c7dd183b7737ebb1a3c9c38eb2a4de66f1e9e.jpeg/v1/w_300,h_220/q2.jpeg",
+       "https://files.supersite.aruba.it/media/20738_66405d89c7f7ff005e705ee93192571dcdde08b5.jpeg/v1/w_300,h_220/q4.jpeg"
+      ],
+      "w": 1.044
+     }
+    ]
+   ]
+  }
+ ]
+}

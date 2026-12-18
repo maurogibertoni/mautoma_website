@@ -1,0 +1,173 @@
+{
+ "title": "Great Western Trail",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_92696178cf6ad930b538613385fc245942c87000.jpeg/v1/w_0,h_548/92696178cf6ad930b538613385fc245942c87000.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Great Western Trail</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>What is the best Pfister game? For many people the answer is Mombasa, but my vote is for Great Western Trail. The game forces you to plan constantly new tactics to get to Kansas City with good cows. And, if the livestock has not the required quality, you lose points. Furthermore, you must always decide whether to get to Kansas City before the others or go slower to execute more actions with buildings. A game too good to keep it on the shelf waiting for a friend to ask you to play. But the Automa is always ready.</p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_70e1167aecc099d303860db2aacf8f256ee0e522.jpeg/v1/w_437,h_0/70e1167aecc099d303860db2aacf8f256ee0e522.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_f3ac2f07462b2840fbd59acc2097143c6e58fbc4.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_58585e512c0ab4f0bd892aa84234da0fdeb5b5df.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Deutsch",
+      "href": "https://files.supersite.aruba.it/media/20738_1fcb64df0df81d6db919a3834284beab363eddbb.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Magyar",
+      "href": "https://files.supersite.aruba.it/media/20738_bfd3f59deb1a6b220954ea0a43de245714b76595.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Español",
+      "href": "https://files.supersite.aruba.it/media/20738_22cee93b1c9f29b200fe0c6bebb82441cbc07a55.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_92696178cf6ad930b538613385fc245942c87000.jpeg/v1/w_0,h_281/92696178cf6ad930b538613385fc245942c87000.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards</strong></p>",
+      "align": "center",
+      "color": "#ffffff",
+      "size": 45,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "button",
+      "text": "Download",
+      "href": "https://files.supersite.aruba.it/media/20738_5f84f7d8099a6edcf993bee67ac9835696095bcb.pdf",
+      "color": "#FFFFFF",
+      "w": 0.995
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_f084bf0c92c81cecf2ab8f1c73e6e6aa121b10ea.jpeg/v1/w_300,h_211/f084bf0c92c81cecf2ab8f1c73e6e6aa121b10ea.jpg",
+       "https://files.supersite.aruba.it/media/20738_9e05be9145d57b6f57926dc13c0efd05e895ed06.jpeg/v1/w_300,h_211/9e05be9145d57b6f57926dc13c0efd05e895ed06.jpg",
+       "https://files.supersite.aruba.it/media/20738_70e1167aecc099d303860db2aacf8f256ee0e522.jpeg/v1/w_300,h_211/70e1167aecc099d303860db2aacf8f256ee0e522.jpg",
+       "https://files.supersite.aruba.it/media/20738_0ddfb1b5202b6cce9ec4da1516312fbdcc199d4a.jpeg/v1/w_300,h_211/0ddfb1b5202b6cce9ec4da1516312fbdcc199d4a.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "Grand Austria Hotel - Let's Waltz",
+ "sections": [
+  {
+   "bg": "#595959",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Grand Austria Hotel - Let's Waltz</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>Let's Waltz is an expansion for Grand Austria Hotel released in 2021 after a Kickstarter campaign.</p><p>The expansion includes 5 modules and the official automa designed by Mauro Gibertoni with Simone Luciani and Virgigno Gigli.</p><p>The automa can be used with just the core box or with any combination of modules (with the exception of module 4 \"Start player\").</p><p>The automa was developed on the basis of the Mautoma (<a href=\"/grand-austria-hotel\" style=\"color:#ffffff\">http://www.mautoma.com/grand-austria-hotel</a>), but it has been improved making it more smooth and faster to manage.</p><p>In these videos you can see how the automa works.</p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_96e9069a04ce65a8823cff51a5dce32ee648730c.png/v1/w_0,h_580/96e9069a04ce65a8823cff51a5dce32ee648730c.png",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

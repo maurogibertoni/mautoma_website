@@ -1,0 +1,93 @@
+{
+ "title": "EMIL 2.0",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> EMIL 2.0</h2>",
+        "align": "left",
+        "color": "#212121",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p><p>These are the rules for the solo mode of Ultimate Railroads, called Emil, with the addition of some house rules. The purpose of the modifications made to Emil is to make the solo experience more similar to a multiplayer game by addressing what I believe are the shortcomings of the original version of Emil:</p></p><ul><li>The fixed turn order;</li><li>The inability to access the higher-value locomotives due to Emil’s minimal contribution to removing locomotive tiles;</li><li>The absence of the \"take 2 coins\" action, which is present in 2-player games;</li><li>Emil randomly chooses action spaces to occupy and ignores that some action spaces are crucial and typically contested first among players;</li><li>Various aspects of player interaction that are not implemented in Emil (e.g., the taking of idea cards or end-game effect cards)</li></ul><p>Emil 2.0, while still a \"beat your score\" solo game, attempts to address all the aforementioned aspects</p>",
+        "align": "left",
+        "color": "#595959",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_caf4e0943fc36bc787929cd760b3a4036b0c1110.jpeg/v1/w_0,h_582/caf4e0943fc36bc787929cd760b3a4036b0c1110.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>RULES FOR EMIL 2.0</strong></p>",
+      "align": "center",
+      "color": "#583d30",
+      "size": 24,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Regole EMIL 2.0 [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_dcd610c3ab6769b5d02b1fd9172e059684c8eab2.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "EMIL 2.0 rules [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_40d7040947171d238e8012a8fcd8565621baf5e5.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  }
+ ]
+}

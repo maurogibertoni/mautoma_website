@@ -1,0 +1,146 @@
+{
+ "title": "Railroad Revolution with Evolution expansion",
+ "sections": [
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Railroad Revolution with Evolution expansion</h2>",
+        "align": "left",
+        "color": "#212121",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>A set of rules allowing you to play a solo game of RAILROAD REVOLUTION with the expansion RAILROAD EVOLUTION. The expansion is mandatory to play at this variant. You will set-up a game for two players and try to beat the Automa.</p>",
+        "align": "left",
+        "color": "#595959",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_5439f0d77dd3fdac0c4d9ef1aa73d88f50932843.jpeg/v1/w_437,h_0/5439f0d77dd3fdac0c4d9ef1aa73d88f50932843.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#583d30",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_72e938e96fe302e1c894d137f45122be60f7690f.pdf",
+      "color": "#FFFFFF",
+      "w": 0.995
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards & Playmat <br></strong></p>",
+      "align": "center",
+      "color": "#583d30",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Pack#1",
+      "href": "https://files.supersite.aruba.it/media/20738_b51209321e453f26f8f40437692cbac819993381.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Pack#2",
+      "href": "https://files.supersite.aruba.it/media/20738_e68df90c6fddb1036b1a96dfea5900166120c179.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Playmat",
+      "href": "https://files.supersite.aruba.it/media/20738_d2251a17221d23b69723cbb54e8fab3b97d9c7aa.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  }
+ ]
+}

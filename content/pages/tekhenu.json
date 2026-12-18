@@ -1,0 +1,137 @@
+{
+ "title": "Tekhenu",
+ "sections": [
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 442.0,
+      "type": "text",
+      "html": "<p><strong>TEKHENU</strong></p><p>This is an alternative solo mode for TEKHENU – THE OBELISK OF THE SUN.<br>This variant slightly differs from the official solo mode Botankhamun and it was created to reach these goals:</p><ul><li>Give the player the chance to play against one, two, or three Automas;</li><li>Make the gameplay more similar to the multiplayer experience, mainly during the setup and Maat phases;</li><li>Provide a new action selection method to avoid the flipping of the Deben token;</li><li>Give the player a clear method to identify where the Automas places their statues, pillars or buildings.</li></ul><p>This solo mode include also the rules for the expansion TIME OF SETH.</p>",
+      "align": "left",
+      "color": "#262626",
+      "size": 18,
+      "w": 0.476
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_97541ed55d6cef4e80e0169e2207275e4f1f2421.jpeg/v1/w_437,h_0/97541ed55d6cef4e80e0169e2207275e4f1f2421.jpg",
+      "href": null,
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Base game ENG",
+      "href": "https://files.supersite.aruba.it/media/20738_5d891328faa74382b67081456df9fbe9744aff7d.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Base + Exp. ENG",
+      "href": "https://files.supersite.aruba.it/media/20738_ebec2a22857efffb701d867b591d709dec71ed86.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Gioco base ITA",
+      "href": "https://files.supersite.aruba.it/media/20738_9c56a62c0da944ea731f7aacee2ba7409cb2620f.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Base + Esp. ITA",
+      "href": "https://files.supersite.aruba.it/media/20738_35a40c17e03f725fd09b8bce62da5b80ab570333.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Juego basico ES",
+      "href": "https://files.supersite.aruba.it/media/20738_31f567635b4d20d570ed07b6acc82dccd3c74b5e.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Jeugo + Exp. ES",
+      "href": "https://files.supersite.aruba.it/media/20738_fc5ed1437dff9f2b8f97f8e806d5396388950aca.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FB925D",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_9d45a431619f4226a0216f8b957c4ee25ce4859e.jpeg/v1/w_300,h_211/9d45a431619f4226a0216f8b957c4ee25ce4859e.jpg",
+       "https://files.supersite.aruba.it/media/20738_55f56f394fe95a4af265ef3d5dcfd45f678772f5.jpeg/v1/w_300,h_211/55f56f394fe95a4af265ef3d5dcfd45f678772f5.jpg",
+       "https://files.supersite.aruba.it/media/20738_d8951bc76b3ed25dafc330227fbbaca5baa87339.jpeg/v1/w_300,h_211/d8951bc76b3ed25dafc330227fbbaca5baa87339.jpg",
+       "https://files.supersite.aruba.it/media/20738_f9c77f5a60f7710c26cf07a76f6f36e27c5781d0.jpeg/v1/w_300,h_211/f9c77f5a60f7710c26cf07a76f6f36e27c5781d0.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

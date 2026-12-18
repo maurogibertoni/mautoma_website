@@ -1,0 +1,36 @@
+{
+ "title": "Steam Power",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_32ef6726195bbae0d20035eb488cb9ab9ff556d7.jpeg/v1/w_0,h_381/32ef6726195bbae0d20035eb488cb9ab9ff556d7.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<h2> Steam Power</h2>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 39,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>Steam Power is a network building game, quite light, but very fun and interactive. The challenge I faced in creating an Automa for Steam Power was that I couldn't design any components solo-specific. The editorial choice was to use exclusively the components of the base game. After an initial moment of confusion, I managed to find the right way and I think that the choice not to create additional material is the right one, because in this way the management of the Automa is not too heavy and remains in line with the spirit of the game.</p>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 18,
+      "w": 1.0
+     }
+    ]
+   ]
+  }
+ ]
+}

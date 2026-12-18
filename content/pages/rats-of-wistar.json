@@ -1,0 +1,47 @@
+{
+ "title": "RATS OF WISTAR",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_0de46d1bce7cbf7e3c47d10054adf8f95ae0521e.png/v1/w_0,h_455/0de46d1bce7cbf7e3c47d10054adf8f95ae0521e.png",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<h2> RATS OF WISTAR</h2>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 39,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p>Rats of Wistar is a new game designed by Danilo Sabia and Simone Luciani, that will be released at Essen Spiel '23 by Craniocreations. This is a very interesting working placement boardgame with a great focus on card tableau building and exploration. The game box includes a Mautoma solo mode, or better to say a Mouse-toma solo mode.</p><p>The automa's turn is very fast to handle. You can see how it works by watching these videos where Rhado plays some turns against the bot.</p>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 18,
+      "w": 1.0
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "button",
+      "text": "Solo Rules",
+      "href": "https://files.supersite.aruba.it/media/20738_ef197528c5ab0099d9c6ecbcaba36855ce9d2eef.pdf",
+      "color": "#FFFFFF",
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

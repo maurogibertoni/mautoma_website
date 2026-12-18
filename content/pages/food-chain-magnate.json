@@ -1,0 +1,138 @@
+{
+ "title": "FCM",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_5fd0906ea6d34a5bccfeed46c56143de17bfe288.jpeg/v1/w_0,h_488/5fd0906ea6d34a5bccfeed46c56143de17bfe288.jpeg",
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> FCM</h2>",
+        "align": "left",
+        "color": "#000000",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>With this solo mode your restaurant chain will have to deal with the infamous <strong>Mautoma Inc.</strong>, a big company that has recently conquered the market thanks to its dense restaurant network, its incorrect pricing battle, the ability to produce many products in a short time (who knows how?) and the not very transparent policy of salary payment.</p>",
+        "align": "left",
+        "color": "#000000",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_175a97044d62e8c9e0eb548922005e255be1b6d4.jpeg/v1/w_437,h_0/175a97044d62e8c9e0eb548922005e255be1b6d4.jpeg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_8d4075c3ca1d3cc3bdeb005495a78245e7d183f2.jpeg/v1/w_0,h_207/8d4075c3ca1d3cc3bdeb005495a78245e7d183f2.jpeg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Download</strong></p>",
+      "align": "center",
+      "color": "#ffffff",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FB925D",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_5fd0906ea6d34a5bccfeed46c56143de17bfe288.jpeg/v1/w_0,h_288/5fd0906ea6d34a5bccfeed46c56143de17bfe288.jpeg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Rulebook [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_d6854646c90a238e618d9c791b1754d51316bb81.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Cards [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_15c025f3c0f6ce2d32410ba6ef2f6a81468123c1.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Playmat [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_e53be5ee92a511e2a33ddc45eb8bd17609625dba.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Regolamento [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_04a04277edc72d17b7a3e632830d36a269df78f0.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Carte [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_ae4ab8868d0a7b7830534fbea3d806deadc51b40.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Playmat [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_2632b4ffaf02c44988eab650311db4575b9d1859.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  }
+ ]
+}

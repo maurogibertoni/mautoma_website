@@ -1,0 +1,117 @@
+{
+ "title": "Tiletum",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 442.0,
+      "type": "text",
+      "html": "<p><strong>TILETUM</strong><br>This is an alternative solo mode for TILETUM. This variant differs from the official solo mode Cardinalbot and it was created to reach these goals:<br>- provide an streamlined solo mode;<br>- give the player the chance to play against one, two, or three automas.</p>",
+      "align": "left",
+      "color": "#ffffff",
+      "size": 18,
+      "w": 0.476
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "image",
+      "src": "https://files.supersite.aruba.it/media/20738_8bcbcbb4805df840ea165cf783fbe9dba1171785.png/v1/w_437,h_0/8bcbcbb4805df840ea165cf783fbe9dba1171785.png",
+      "href": null,
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook and cards</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Rulebook ENG",
+      "href": "https://files.supersite.aruba.it/media/20738_1e4a363c1da8e3fe03d3b0696c360de6ec105873.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Regolamento ITA",
+      "href": "https://files.supersite.aruba.it/media/20738_b48376296f15f073be94795f607352cc96053325.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Cards ENG",
+      "href": "https://files.supersite.aruba.it/media/20738_78a7e595a743c956adce969e680f7f90ffe939cf.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Carta Aiuto Giocatore ITA",
+      "href": "https://files.supersite.aruba.it/media/20738_2975742085a7a292c8486f945ca52715340a1237.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#006DDE",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_861372aea645e670d11e89d344862e30423643c8.png/v1/w_300,h_211/861372aea645e670d11e89d344862e30423643c8.png",
+       "https://files.supersite.aruba.it/media/20738_a539ec597a014e298fe787ec6d4914ae59c0fab4.png/v1/w_300,h_211/a539ec597a014e298fe787ec6d4914ae59c0fab4.png",
+       "https://files.supersite.aruba.it/media/20738_7a61903379e3c46985d526ac6fd98d2f6424dee6.png/v1/w_300,h_211/7a61903379e3c46985d526ac6fd98d2f6424dee6.png",
+       "https://files.supersite.aruba.it/media/20738_25722353ad3fb8c93c4439705978fac4664e0ca9.png/v1/w_300,h_211/25722353ad3fb8c93c4439705978fac4664e0ca9.png"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

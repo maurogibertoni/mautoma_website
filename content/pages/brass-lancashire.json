@@ -1,0 +1,278 @@
+{
+ "title": "Brass Lancashire Mautoma",
+ "sections": [
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_8d0a1a5acc60ae4d4fefec75d16e2bc8e1a41fe8.jpeg/v1/w_0,h_557/8d0a1a5acc60ae4d4fefec75d16e2bc8e1a41fe8.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Brass Lancashire Mautoma</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 36.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>Brass Lancashire is a great classic boardgame, where players must build their own coal and cotton distribution network. The main feature is the high positive interaction among players. The construction of mines or Links often favors the opponents. The development of AI was quite difficult, because I tried to design a system that was at the same time easy to manage and able to simulate a human player in the interaction and exploitation of common resources.</p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_51a5640a6adcbcf346e63249317f15e5b8b7af60.jpeg/v1/w_437,h_0/51a5640a6adcbcf346e63249317f15e5b8b7af60.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpeg/v1/w_0,h_214/fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_2426d92dd4e52fdc6685c0102992eca7c898be03.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Français",
+      "href": "https://files.supersite.aruba.it/media/20738_b769fb7e10a0e036d32c5b15e1381a3c539407ae.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_ce26dad23a305d60b573e722272137a5c02827ab.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpeg/v1/w_0,h_288/fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Part 1",
+      "href": "https://files.supersite.aruba.it/media/20738_15d249f2c675796c3e873bf681176bbbb39d9689.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Part 2",
+      "href": "https://files.supersite.aruba.it/media/20738_851c7657d2b1265d5645933185718242b374c4fb.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Part 3",
+      "href": "https://files.supersite.aruba.it/media/20738_3e100a7d6fe65a64afd65283879e2b8bf5f3686c.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Part 4",
+      "href": "https://files.supersite.aruba.it/media/20738_d0548827c84c1091e40918e50d0654e869888333.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Part 5",
+      "href": "https://files.supersite.aruba.it/media/20738_c557a995a5f88f78f7053ce18b9c98682c868448.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Part 6",
+      "href": "https://files.supersite.aruba.it/media/20738_86f5a3ad855de72fb5da8734d3e7b290a4557167.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Support Documentation</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpeg/v1/w_0,h_277/fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "FAQ [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_7efa38629a23514e6af1186d5edddc9487df8964.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Examples [ENG]",
+      "href": "https://files.supersite.aruba.it/media/20738_aa5c21f73c6ad3a02223fdcc61972f781e28566a.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Exemples [FRA]",
+      "href": "https://files.supersite.aruba.it/media/20738_23c16cef6d535f474a9417bffb39783f3d3d3ca4.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Esempi [ITA]",
+      "href": "https://files.supersite.aruba.it/media/20738_76431138556fe2b9fe2a3e0632069ec151c7f826.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_e4c32501abbce26079da69bab1d3b7f5f880acdc.jpeg/v1/w_300,h_211/e4c32501abbce26079da69bab1d3b7f5f880acdc.jpg",
+       "https://files.supersite.aruba.it/media/20738_fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpeg/v1/w_300,h_211/fd71ef59bdea0cbc8a7cc570e391e713a6db135f.jpg",
+       "https://files.supersite.aruba.it/media/20738_aef132a000b2f8808fcaa72b71afe408280997a9.jpeg/v1/w_300,h_211/aef132a000b2f8808fcaa72b71afe408280997a9.jpg",
+       "https://files.supersite.aruba.it/media/20738_51a5640a6adcbcf346e63249317f15e5b8b7af60.jpeg/v1/w_300,h_211/51a5640a6adcbcf346e63249317f15e5b8b7af60.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}

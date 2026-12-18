@@ -1,0 +1,502 @@
+{
+ "title": "Marco Polo",
+ "sections": [
+  {
+   "bg": "#006DDE",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpeg/v1/w_0,h_529/cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 36.0,
+        "width": 437.0,
+        "type": "image",
+        "src": "https://files.supersite.aruba.it/media/20738_1efb202e8e3537bd20c9a8228bf888c5e6441df3.jpeg/v1/w_437,h_0/1efb202e8e3537bd20c9a8228bf888c5e6441df3.jpg",
+        "href": null,
+        "w": 0.471
+       }
+      ]
+     },
+     {
+      "type": "stack",
+      "w": 0.48,
+      "items": [
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<h2> Marco Polo</h2>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 39,
+        "w": 0.476
+       },
+       {
+        "left": 521.0,
+        "width": 442.0,
+        "type": "text",
+        "html": "<p>The Voyages of Marco Polo, a game created by Daniele Tascini and Simone Luciani, is now a great classic and as far as I'm concerned it represents the maximum expression of dice management.</p><p><p>Here the Mautoma uses one of the eight characters of the game and it changes its strategy accordingly. If you want to train and explore all the possibilities of this beautiful game, with Mautoma you will have hours or hours of fun.</p></p>",
+        "align": "left",
+        "color": "#ffffff",
+        "size": 18,
+        "w": 0.476
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Rulebook</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#006DDE",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpeg/v1/w_0,h_214/cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "English",
+      "href": "https://files.supersite.aruba.it/media/20738_165d70f97b4083f43423f571044399e7f4032dbb.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 359.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Italiano",
+      "href": "https://files.supersite.aruba.it/media/20738_c4b7334cc1dee341eff15414370c79cea59e01fc.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     },
+     {
+      "left": 683.0,
+      "width": 275.0,
+      "type": "button",
+      "text": "Deutsch",
+      "href": "https://files.supersite.aruba.it/media/20738_55c1505912fb9cffc37b01a49b894185499c3513.pdf",
+      "color": "#FFFFFF",
+      "w": 0.296
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards & Playmat</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#006DDE",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpeg/v1/w_0,h_214/cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Automa deck",
+      "href": "https://files.supersite.aruba.it/media/20738_81eb48a33de7ff20679942572aeebf429ef72512.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     },
+     {
+      "left": 521.0,
+      "width": 437.0,
+      "type": "button",
+      "text": "Playmat",
+      "href": "https://files.supersite.aruba.it/media/20738_0ba377f5aa6aee10bf0e41a2d4a9db33c3f810af.pdf",
+      "color": "#FFFFFF",
+      "w": 0.471
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Character cards [ENG]</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#006DDE",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpeg/v1/w_0,h_334/cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Mercator Ex Tabriz",
+      "href": "https://files.supersite.aruba.it/media/20738_216e4db2bf4438e15b6c13b5b03ad86aa5fd624a.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Matteo Polo",
+      "href": "https://files.supersite.aruba.it/media/20738_128b76c1b7e8bad588125ba1080aa762d281e3b7.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Berke Kahn",
+      "href": "https://files.supersite.aruba.it/media/20738_419e5862ed499302c6f242dc8e0c559c3201e25a.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Johannes Caprini",
+      "href": "https://files.supersite.aruba.it/media/20738_252b4cf1f33e3c5cf827ee31c764da26a01b38e7.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Kubilai Kahn",
+      "href": "https://files.supersite.aruba.it/media/20738_b0088ae3045bddf84d4dd1d4096e95163eea080c.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Raschid",
+      "href": "https://files.supersite.aruba.it/media/20738_7697d4692360dd91cbe4be60090f9955c941c0b3.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Niccolò & Marco",
+      "href": "https://files.supersite.aruba.it/media/20738_455f8e75ff834ea1db798c46631d0b5c77af70ef.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Wilhelm Von Rubruk",
+      "href": "https://files.supersite.aruba.it/media/20738_b5cecd72a84ab6acd8279bbf497b68a88aa0f085.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong> Character cards [ITA]</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#006DDE",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpeg/v1/w_0,h_334/cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Mercator Ex Tabriz",
+      "href": "https://files.supersite.aruba.it/media/20738_473855f9b14130dbc6f54d7eab019c387e588dd7.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Matteo Polo",
+      "href": "https://files.supersite.aruba.it/media/20738_d9e172dc2d27faa4f4408b21b29c1ddf7bfb4e3b.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Berke Kahn",
+      "href": "https://files.supersite.aruba.it/media/20738_bc3222664a836a44debcb652d23fffe7a68302e0.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Johannes Caprini",
+      "href": "https://files.supersite.aruba.it/media/20738_275c240ffe41b29d68cdab9fd0f0204d7d14c2a1.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Kubilai Kahn",
+      "href": "https://files.supersite.aruba.it/media/20738_65f100e1946891f875967ab3c84b3c2499821730.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Raschid",
+      "href": "https://files.supersite.aruba.it/media/20738_f2f7af8af67d068a2a5b38e0f3c8cd71c363ae24.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Niccolò & Marco",
+      "href": "https://files.supersite.aruba.it/media/20738_7b8ce7ff05243f2268e3d981877468bb7ee30cd8.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Wilhelm Von Rubruk",
+      "href": "https://files.supersite.aruba.it/media/20738_8e20a4d145ced9758887f44a48ee7588cf1ed4da.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#FFFFFF",
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 928.0,
+      "type": "text",
+      "html": "<p><strong>Cards, Playmat, character cards [DEU]</strong></p>",
+      "align": "center",
+      "color": "#595959",
+      "size": 45,
+      "w": 1.0
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#006DDE",
+   "bgimg": "https://files.supersite.aruba.it/media/20738_cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpeg/v1/w_0,h_380/cb7f9454fa6ecf7ea840fd85a9dee1efdf4bc434.jpg",
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Karten",
+      "href": "https://files.supersite.aruba.it/media/20738_bf80a68690bcffdc9f584b5c45c984db85ab5073.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Spielmatte",
+      "href": "https://files.supersite.aruba.it/media/20738_afe789fc5aef2028dbcfe69e37fa1bbcffef6925.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Mercator Ex Tabriz",
+      "href": "https://files.supersite.aruba.it/media/20738_3f8b6bb8fee0301f1055ace8cb1ecb5a4c9fd505.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Johannes Caprini",
+      "href": "https://files.supersite.aruba.it/media/20738_843d1ef6444ea2197d4da66af7723be5e27b3b12.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Matteo Polo",
+      "href": "https://files.supersite.aruba.it/media/20738_63cfca67c320494e93e28bfcf08258c97b02287d.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Berke Kahn",
+      "href": "https://files.supersite.aruba.it/media/20738_9e5f08073ba2c91a61fe94b7d1611708c1407121.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 521.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Kubilai Kahn",
+      "href": "https://files.supersite.aruba.it/media/20738_ea2e59859e84825950d646fa9b8d335ec208b733.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 764.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Raschid",
+      "href": "https://files.supersite.aruba.it/media/20738_70a275a948bedf6c5d18ee4525dac3e02d6cc088.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ],
+    [
+     {
+      "left": 36.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Niccolò & Marco",
+      "href": "https://files.supersite.aruba.it/media/20738_ebe58189120596e0927ab796c6ed74c7f6c3d112.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     },
+     {
+      "left": 278.0,
+      "width": 195.0,
+      "type": "button",
+      "text": "Wilhelm Von Rubruk",
+      "href": "https://files.supersite.aruba.it/media/20738_4295630daf2e1663230972ae4cec84c547bbb56c.pdf",
+      "color": "#FFFFFF",
+      "w": 0.21
+     }
+    ]
+   ]
+  },
+  {
+   "bg": "#212121",
+   "bgimg": null,
+   "dark": true,
+   "rows": [
+    [
+     {
+      "left": 36.0,
+      "width": 923.0,
+      "type": "gallery",
+      "srcs": [
+       "https://files.supersite.aruba.it/media/20738_1bb08cd515c7ffcc622db81437139c1426752a31.jpeg/v1/w_300,h_211/1bb08cd515c7ffcc622db81437139c1426752a31.jpg",
+       "https://files.supersite.aruba.it/media/20738_78738910c1b3b0cd4dcf2e1c422f28f5f7daed86.jpeg/v1/w_300,h_211/78738910c1b3b0cd4dcf2e1c422f28f5f7daed86.jpg",
+       "https://files.supersite.aruba.it/media/20738_719a85cbfffb1a48ec27e6661d2ca8b513a52357.jpeg/v1/w_300,h_211/719a85cbfffb1a48ec27e6661d2ca8b513a52357.jpg",
+       "https://files.supersite.aruba.it/media/20738_253db7a28a2cf62aea8c1d7734bb2a77e3732d1b.jpeg/v1/w_300,h_211/253db7a28a2cf62aea8c1d7734bb2a77e3732d1b.jpg"
+      ],
+      "w": 0.995
+     }
+    ]
+   ]
+  }
+ ]
+}
