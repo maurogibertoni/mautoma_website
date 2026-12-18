@@ -1,0 +1,17 @@
+/* PROPOSTA A — "Studio": bianco, nero, molto spazio, il blu del logo come unico accento */
+@import url("_base.css");
+:root {
+  --bg: #ffffff; --bg-alt: #f5f5f7; --text: #3a3a40; --title: #0b0b0f; --muted: #6b6b75; --menu: #55555e;
+  --accent: #1a1aa8; --accent-dark: #11117a; --on-accent: #fff;
+  --line: #ececef; --line-strong: #c9c9d1;
+  --font-head: "Inter", system-ui, sans-serif; --font-body: "Inter", system-ui, sans-serif;
+  --head-weight: 600; --head-tracking: -0.03em;
+  --header-bg: rgba(255,255,255,.92);
+  --footer-bg: #0b0b0f; --footer-text: #c9c9d1; --footer-title: #fff; --footer-line: #2a2a30;
+  --btn-bg: #fff; --btn-text: #0b0b0f; --btn-border: #d6d6dc; --btn-hover-bg: #0b0b0f; --btn-hover-text: #fff;
+  --radius: 999px; --radius-img: 6px; --shadow: 0 20px 40px -20px rgba(11,11,15,.35);
+  --card-bg: transparent; --card-border: 0; --card-pad: 18px 0 0;
+}
+.site-header { backdrop-filter: saturate(1.4) blur(10px); }
+.card:hover { transform: none; box-shadow: none; }
+.card:hover h3 { color: var(--accent); }

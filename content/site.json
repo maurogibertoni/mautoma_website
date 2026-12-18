@@ -5,10 +5,28 @@
   "banner": "https://files.supersite.aruba.it/media/20738_728da033dfc98f83b4beed03889756d7837c1d80.jpeg/v1/w_0,h_200/728da033dfc98f83b4beed03889756d7837c1d80.jpg",
   "email": "maurogibertoni@gmail.com",
   "menu": [
-    {"label": "Home", "href": "/"},
-    {"label": "Blog", "href": "/blog"},
-    {"label": "Mautomas", "href": "/mauto2"},
-    {"label": "Donate", "href": "/support-mautoma"},
-    {"label": "Contacts", "href": "/contacts"}
-  ]
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    },
+    {
+      "label": "Mautomas",
+      "href": "/mauto2"
+    },
+    {
+      "label": "Donate",
+      "href": "/support-mautoma"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contacts"
+    }
+  ],
+  "tagline": "Automa design for board games",
+  "hero_title": "Solo modes that play like a real opponent.",
+  "hero_text": "Mautoma designs automas for board games: official solo modes created with publishers, and free unofficial variants for the gaming community."
 }
