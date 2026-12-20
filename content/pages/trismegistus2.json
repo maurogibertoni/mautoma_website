@@ -94,6 +94,22 @@
       "size": 18,
       "w": 0.296
      }
+    ],
+    [
+     {
+      "type": "video",
+      "w": 0.48,
+      "left": 0,
+      "width": 445.44,
+      "src": "https://www.youtube-nocookie.com/embed/78ZOfUzP-3A"
+     },
+     {
+      "type": "video",
+      "w": 0.48,
+      "left": 0,
+      "width": 445.44,
+      "src": "https://www.youtube-nocookie.com/embed/3UdhQznHTRw"
+     }
     ]
    ]
   },

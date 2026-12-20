@@ -31,6 +31,32 @@
      }
     ]
    ]
+  },
+  {
+   "bg": null,
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "text",
+      "w": 1,
+      "left": 0,
+      "width": 928,
+      "html": "<p><strong>Videos</strong></p>",
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "w": 1,
+      "left": 0,
+      "width": 928,
+      "src": "https://www.youtube-nocookie.com/embed/W_9M7zxJe1c"
+     }
+    ]
+   ]
   }
  ]
 }

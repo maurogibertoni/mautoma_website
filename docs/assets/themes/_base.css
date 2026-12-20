@@ -87,6 +87,8 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--title); font-weight: va
 .page-sections .section:not(.hero) .row:has(.cell-text), .page-sections .section:not(.hero) .row:has(.cell-gallery) { margin-top: 0; }
 .page-sections .section:not(.hero) .cell-button { flex: 0 0 auto !important; }
 .page-sections .section:not(.hero) .cell-text { flex-basis: 100% !important; }
+.page-sections .section:not(.hero) .row:has(.cell-video) { flex-wrap: nowrap; gap: 20px; }
+.page-sections .section:not(.hero) .cell-video { flex: 1 1 0 !important; }
 .page-sections .section:not(.hero) .section-title { margin-top: 32px; margin-bottom: 18px; }
 .page-sections .section:not(.hero) .row:first-child .section-title { margin-top: 0; }
 .page-sections .section:not(.hero) .cell-gallery { flex-basis: 100% !important; margin-top: 40px; }

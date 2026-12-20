@@ -49,6 +49,46 @@
      }
     ]
    ]
+  },
+  {
+   "bg": null,
+   "bgimg": null,
+   "dark": false,
+   "rows": [
+    [
+     {
+      "type": "text",
+      "w": 1,
+      "left": 0,
+      "width": 928,
+      "html": "<p><strong>Videos</strong></p>",
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "type": "video",
+      "w": 0.32,
+      "left": 0,
+      "width": 296.96,
+      "src": "https://www.youtube-nocookie.com/embed/mDhqRWC0q5c"
+     },
+     {
+      "type": "video",
+      "w": 0.32,
+      "left": 0,
+      "width": 296.96,
+      "src": "https://www.youtube-nocookie.com/embed/GdvQu8ibhMk"
+     },
+     {
+      "type": "video",
+      "w": 0.32,
+      "left": 0,
+      "width": 296.96,
+      "src": "https://www.youtube-nocookie.com/embed/PrZkwhm2od8"
+     }
+    ]
+   ]
   }
  ]
 }
