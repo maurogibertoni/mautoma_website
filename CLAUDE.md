@@ -17,7 +17,7 @@ Lingua del sito: inglese. Lingua con il proprietario: italiano.
 
 ## Flusso di lavoro
 1. Modifica i file in `content/` (o `assets/`).
-2. `python3 tools/build.py` (anteprima su github.io: `SITE_BASE=/mautoma_website python3 tools/build.py`).
+2. `python3 tools/build.py` (senza SITE_BASE: il sito è servito su https://www.mautoma.com, dominio personalizzato di GitHub Pages; `docs/CNAME` = www.mautoma.com).
 3. Controlla il risultato (es. screenshot con Chrome headless da `python3 -m http.server` in `docs/`).
 4. Commit e push su `main`: GitHub Pages pubblica in circa un minuto.
 
