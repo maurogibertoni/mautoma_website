@@ -257,7 +257,7 @@ def post_cards(posts):
     for p in posts:
         excerpt = f'<p class="excerpt">{esc(strip_tags(p["body"])[:120].rsplit(" ", 1)[0])}…</p>' if CLEAN else ""
         cards.append(f"""<a class="card" href="{post_url(p)}">
-  <div class="card-img" style="background-image:url('{media(p.get('cover'))}')"></div>
+  <div class="card-img" style="background-image:url('{media(p.get('card_cover') or p.get('cover'))}')"></div>
   <div class="card-body">
     <div class="meta">{p['date']}</div>
     <h3>{esc(p['title'])}</h3>

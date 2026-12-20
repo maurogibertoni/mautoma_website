@@ -5,7 +5,7 @@ Lingua del sito: inglese. Lingua con il proprietario: italiano.
 
 ## Struttura
 - `content/site.json` — dominio, logo, banner, menu, `theme` (tema grafico attivo: `contrast`), testi della home (`tagline`, `hero_title`, `hero_text`).
-- `content/posts.json` — post del blog: `id` (numero, univoco), `slug`, `title`, `date` (AAAA-MM-GG), `tags`, `cover` (URL immagine), `body` (HTML semplice: `<p>`, `<br>`, `<a>`, `<ul>`, `<strong>`).
+- `content/posts.json` — post del blog: `id` (numero, univoco), `slug`, `title`, `date` (AAAA-MM-GG), `tags`, `cover` (URL immagine, mostrata intera nel post), `card_cover` (facoltativa: versione ritagliata per le schede di home e blog), `body` (HTML semplice: `<p>`, `<br>`, `<a>`, `<ul>`, `<strong>`).
 - `content/pages/<slug>.json` — una pagina per file, pubblicata su `/<slug>/`. Formato: `title` + `sections[]`;
   ogni sezione ha `bg` (colore), `bgimg` (immagine di sfondo, opzionale), `dark` (testo chiaro), `rows[]`;
   ogni riga è una lista di elementi con `w` (larghezza 0–1) e `type`:
