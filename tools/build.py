@@ -45,6 +45,10 @@ def media(url):
     if url.startswith("//"):
         url = "https:" + url
     local = MEDIA.get(url) or MEDIA.get(re.sub(r"/v1/[^/]+/", "/v1/w_0,h_0/", url))
+    if not local:  # stesso file con un suffisso diverso nell'indirizzo (es. /o/nome file.pdf)
+        h = re.search(r"/media/\d+_([0-9a-f]{40})\.", url)
+        if h:
+            local = next((v for v in MEDIA.values() if h.group(1) in v), None)
     if local and (DOCS / local.lstrip("/")).exists():
         return local
     return url

@@ -11,7 +11,7 @@ Lingua del sito: inglese. Lingua con il proprietario: italiano.
   ogni riga è una lista di elementi con `w` (larghezza 0–1) e `type`:
   `text` (`html`, `align`, `color`, `size`), `image` (`src`, `href`), `button` (`text`, `href`),
   `gallery` (`srcs`), `video` (`src`), `stack` (`items`: elementi impilati in una colonna).
-- `content/media_map.json` — URL originali SuperSite → file locali in `docs/media/` (immagini e PDF scaricati).
+- `content/media_map.json` — URL originali SuperSite → file locali in `docs/media/`. Tutti i 311 file (164 PDF, 147 immagini) sono stati scaricati il 2026-12-20: il sito non dipende più da SuperSite. Copia degli originali sul PC del proprietario in Documenti\mautoma-backup\files.
 - `assets/themes/contrast.css` (+ `_base.css`) — grafica attuale, scelta dal proprietario (tutto il sito in blu notte con intestazione bianca e linee chiare spesse tra le sezioni, accento azzurro, Space Grotesk + Inter). `assets/style.css` è la vecchia grafica SuperSite, non più usata.
 - `tools/build.py` — genera il sito in `docs/` (servito da GitHub Pages, branch `main`, cartella `/docs`).
 
