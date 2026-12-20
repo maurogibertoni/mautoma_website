@@ -312,14 +312,14 @@ def render_home(posts):
 </section>
 <section class="section">
   <div class="wrap">
-    <div class="section-head"><h2 class="section-title">Official solo modes</h2><a class="more" href="/mauto2">All Mautomas →</a></div>
-    <div class="covers-grid">{feat}</div>
+    <div class="section-head"><h2 class="section-title">Latest news</h2><a class="more" href="/blog">All posts →</a></div>
+    {post_cards(posts[:3])}
   </div>
 </section>
 <section class="section alt">
   <div class="wrap">
-    <div class="section-head"><h2 class="section-title">Latest news</h2><a class="more" href="/blog">All posts →</a></div>
-    {post_cards(posts[:3])}
+    <div class="section-head"><h2 class="section-title">Official solo modes</h2><a class="more" href="/mauto2">All Mautomas →</a></div>
+    <div class="covers-grid">{feat}</div>
   </div>
 </section>"""
 
