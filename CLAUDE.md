@@ -13,6 +13,7 @@ Lingua del sito: inglese. Lingua con il proprietario: italiano.
   `gallery` (`srcs`), `video` (`src`), `stack` (`items`: elementi impilati in una colonna).
 - `content/media_map.json` — URL originali SuperSite → file locali in `docs/media/`. Tutti i 311 file (164 PDF, 147 immagini) sono stati scaricati il 2026-12-20: il sito non dipende più da SuperSite. Copia degli originali sul PC del proprietario in Documenti\mautoma-backup\files.
 - `assets/themes/contrast.css` (+ `_base.css`) — grafica attuale, scelta dal proprietario (tutto il sito in blu notte con intestazione bianca e linee chiare spesse tra le sezioni, accento azzurro, Space Grotesk + Inter). `assets/style.css` è la vecchia grafica SuperSite, non più usata.
+- Statistiche di visita: GoatCounter (senza cookie), pannello https://maurogibertoni.goatcounter.com (account del proprietario). Lo script è aggiunto da build.py (variabile STATS) solo nella build senza SITE_BASE.
 - `tools/build.py` — genera il sito in `docs/` (servito da GitHub Pages, branch `main`, cartella `/docs`).
 
 ## Flusso di lavoro

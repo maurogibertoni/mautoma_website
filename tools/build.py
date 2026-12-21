@@ -20,6 +20,8 @@ OUT = ROOT / os.environ.get("SITE_OUT", "docs")
 DOCS = ROOT / "docs"
 SITE = json.loads((CONTENT / "site.json").read_text(encoding="utf-8"))
 BASE = os.environ.get("SITE_BASE", "").rstrip("/")
+# Statistiche di visita (GoatCounter, senza cookie): solo nella versione pubblicata sul dominio
+STATS = "" if BASE else '<script data-goatcounter="https://maurogibertoni.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
 THEME = os.environ.get("SITE_THEME", SITE.get("theme", "")).strip()
 CLEAN = bool(THEME)  # i temi nuovi usano il layout "pulito" (niente sfondi dietro i testi)
 
@@ -114,7 +116,7 @@ def layout(title, body, description="", active="", body_class=""):
 {body}
 </main>
 {footer}
-</body>
+{STATS}</body>
 </html>
 """
 
