@@ -382,6 +382,15 @@ def main():
   var m = location.pathname.match(/\\/blog-detail\\/post\\/(\\d+)/);
   var map = {json.dumps(slugs)};
   if (m && map[m[1]] && location.pathname.indexOf(map[m[1]]) < 0) {{ location.replace(map[m[1]]); return; }}
+  // Vecchi indirizzi SuperSite con un prefisso (es. /mautomas/brass-lancashire) o con maiuscole: porta alla pagina con lo stesso nome
+  var pages = {json.dumps(sorted(PAGES))};
+  var parts = location.pathname.toLowerCase().replace(/\\.html?$/, "").split("/").filter(Boolean);
+  if (parts.length >= 1 && parts[0] !== "blog-detail") {{
+    for (var i = parts.length - 1; i >= 0; i--) {{
+      if (pages.indexOf(parts[i]) >= 0) {{ location.replace("{BASE}/" + parts[i] + "/"); return; }}
+    }}
+  }}
+  if (parts.length === 1 && parts[0] === "mautomas") {{ location.replace("{BASE}/mauto2/"); return; }}
 }})();
 </script>"""
     write("/404.html", layout("Page not found",
