@@ -23,7 +23,7 @@
       "left": 36.0,
       "width": 928.0,
       "type": "text",
-      "html": "<p>Rats of Wistar is a new game designed by Danilo Sabia and Simone Luciani, that will be released at Essen Spiel '23 by Craniocreations. This is a very interesting working placement boardgame with a great focus on card tableau building and exploration. The game box includes a Mautoma solo mode, or better to say a Mouse-toma solo mode.</p><p>The automa's turn is very fast to handle. You can see how it works by watching these videos where Rhado plays some turns against the bot.</p>",
+      "html": "<p>Rats of Wistar is a new game designed by Danilo Sabia and Simone Luciani, that will be released at Essen Spiel '23 by Craniocreations. This is a very interesting working placement boardgame with a great focus on card tableau building and exploration. The game box includes a Mautoma solo mode, or better to say a Mouse-toma solo mode.</p><p>The automa's turn is very fast to handle. You can see how it works by watching the videos below.</p>",
       "align": "left",
       "color": "#ffffff",
       "size": 18,
@@ -61,17 +61,24 @@
     [
      {
       "type": "video",
-      "w": 0.48,
+      "w": 0.32,
       "left": 0,
       "width": 445.44,
       "src": "https://www.youtube-nocookie.com/embed/aNt21ufU22E"
      },
      {
       "type": "video",
-      "w": 0.48,
+      "w": 0.32,
       "left": 0,
       "width": 445.44,
       "src": "https://www.youtube-nocookie.com/embed/dQ6HvqF6fNM"
+     },
+     {
+      "type": "video",
+      "w": 0.32,
+      "left": 0,
+      "width": 296.96,
+      "src": "https://www.youtube-nocookie.com/embed/C0DFgwkDiVw"
      }
     ]
    ]
